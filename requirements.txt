@@ -1,12 +1,16 @@
-pandas>=2.0
-numpy>=1.26
-scikit-learn>=1.4
-joblib>=1.3
-requests>=2.31
+# Versoes fixas: o Streamlit Community Cloud reinstala as dependencias a cada
+# reinicio do app. Com ">=", uma versao nova publicada no PyPI muda o ambiente
+# sem nenhum commit. Conjunto testado em 02/12/2026 (Python 3.11 a 3.13).
+# Para atualizar: troque as versoes, rode `pytest` e `python executar_poc.py --sem-rede`.
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+joblib==1.6.0
+requests==2.34.2
 
 # Painel MVP
-streamlit>=1.30
-plotly>=5.18
+streamlit==1.68.0
+plotly==7.2.0
 
 # Graficos do notebook de EDA (notebooks/eda_sprint2.ipynb)
-matplotlib>=3.8
+matplotlib==3.11.2
